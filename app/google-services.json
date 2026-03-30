@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "472419933952",
+    "firebase_url": "https://fir-fcef2-default-rtdb.firebaseio.com",
+    "project_id": "fir-fcef2",
+    "storage_bucket": "fir-fcef2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472419933952:android:62dbe13b4d71d91b439de5",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7bhiBMGZzmSU9RwlGr0uM0zRPdDDaviw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
